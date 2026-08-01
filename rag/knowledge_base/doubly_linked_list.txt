@@ -1,0 +1,23 @@
+TOPIC: Doubly Linked List
+
+DEFINITION: A doubly linked list is a data structure that consists of nodes, each containing a value and two pointers, one pointing to the next node and one to the previous node, allowing for efficient traversal in both forward and backward directions. This data structure solves the problem of needing to access and manipulate elements in a sequence from both ends. It provides more flexibility than a singly linked list, where only forward traversal is possible.
+
+TIME_COMPLEXITY: O(1) for insertion and deletion at the beginning or end of the list, and O(n) for searching, where n is the number of elements in the list, as in the worst case, the entire list may need to be traversed.
+
+SPACE_COMPLEXITY: O(n), where n is the number of elements in the list, as each node requires additional space to store the pointers to the previous and next nodes.
+
+USE_WHEN: A doubly linked list is the right tool when you need to frequently insert or delete elements at arbitrary positions in a sequence, or when you need to traverse a sequence in both forward and backward directions. This is particularly useful in applications such as database query results or browser history.
+
+AVOID_WHEN: A doubly linked list is a poor choice when memory is limited, as it requires more space than a singly linked list, and when the sequence is mostly static, as the overhead of maintaining the extra pointers may not be justified; in such cases, an array or a singly linked list may be more suitable.
+
+EXAMPLE:
+  Initially, the list is empty: []
+  Insert 1 at the beginning: [1]
+  Insert 2 at the end: [1 -> 2]
+  Insert 3 at the beginning: [3 -> 1 -> 2]
+  Delete the middle element (1): [3 -> 2]
+  Check the final state: [3 -> 2] 
+
+REAL_WORLD_ANALOGY: A doubly linked list can be thought of as a two-way street, where you can move in both directions, similar to how you can drive or walk in both directions on a road, and each intersection (node) has a sign pointing to the previous and next intersection.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of data structures and algorithms.

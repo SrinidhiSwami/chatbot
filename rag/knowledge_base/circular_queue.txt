@@ -1,0 +1,31 @@
+TOPIC: Circular Queue
+
+DEFINITION: 
+A circular queue is a type of data structure that follows the First-In-First-Out (FIFO) principle, where the last element is connected to the first element to form a circle, allowing for efficient use of space. This design solves the problem of wasted space in a traditional queue when elements are removed from the front and added to the rear. It enables the queue to wrap around to the beginning when it reaches the end.
+
+TIME_COMPLEXITY: 
+The time complexity of a circular queue is O(1) for both enqueue and dequeue operations, as these operations can be performed in constant time regardless of the number of elements in the queue.
+
+SPACE_COMPLEXITY: 
+The space complexity of a circular queue is O(n), where n is the number of elements in the queue, as each element requires a constant amount of space.
+
+USE_WHEN: 
+A circular queue is useful when implementing job scheduling systems, print queues, or other applications where tasks need to be processed in a FIFO order and memory efficiency is crucial. It's also beneficial when the number of elements is fixed and known in advance.
+
+AVOID_WHEN: 
+A circular queue may not be the best choice when the number of elements is highly dynamic or unpredictable, as it can lead to inefficient use of space or require frequent resizing, in which case a dynamic data structure like a linked list might be more suitable.
+
+EXAMPLE: 
+Suppose we have a circular queue with a capacity of 5 elements: [1, 2, 3, _, _]. 
+  - Enqueue 4: [1, 2, 3, 4, _] 
+  - Enqueue 5: [1, 2, 3, 4, 5] 
+  - Dequeue: [2, 3, 4, 5, _] (remove 1) 
+  - Enqueue 6: [2, 3, 4, 5, 6] 
+  - Dequeue: [3, 4, 5, 6, _] (remove 2) 
+The final state is: [3, 4, 5, 6, _] 
+Result: 
+
+REAL_WORLD_ANALOGY: 
+A circular queue can be thought of as a merry-go-round, where riders (elements) enter and exit in a circular fashion, and when the ride (queue) is full, new riders can only join when some exit, making space for them.
+
+SOURCE_NOTE:

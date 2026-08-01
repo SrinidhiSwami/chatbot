@@ -1,0 +1,23 @@
+TOPIC: Two Pointer Technique
+
+DEFINITION: The Two Pointer Technique is a problem-solving approach used in algorithms where two pointers, or references, are utilized to traverse through a data structure, such as an array or linked list, in a coordinated manner. This technique helps solve problems that require comparing or processing elements from different parts of the data structure. It is particularly useful for finding pairs or sequences that satisfy certain conditions.
+
+TIME_COMPLEXITY: O(n), where n is the number of elements in the data structure, because in the worst case, the pointers may need to traverse the entire data structure.
+
+SPACE_COMPLEXITY: O(1), as the technique typically only uses a constant amount of space to store the two pointers, regardless of the size of the input data structure.
+
+USE_WHEN: The Two Pointer Technique is useful when you need to find a pair of elements in a sorted or partially sorted data structure that satisfy a certain condition, such as finding a pair of numbers that add up to a target sum. It is also useful for problems that require comparing elements from different parts of the data structure.
+
+AVOID_WHEN: This technique may not be the best choice for problems that require random access to elements in the data structure, as the pointers can only move in a linear fashion. In such cases, a different approach, such as using a hash table, may be more suitable.
+
+EXAMPLE:
+Consider finding a pair of numbers in a sorted array [1, 2, 3, 4, 5] that add up to 7.
+  Start with two pointers, one at the beginning (1) and one at the end (5).
+  Compare the sum of the values at the two pointers: 1 + 5 = 6, which is less than 7.
+    Move the left pointer to the right: [1 -> 2, 2, 3, 4, 5 <- 5].
+  Compare the sum again: 2 + 5 = 7, which is equal to 7.
+    Result: [2, 5] 
+
+REAL_WORLD_ANALOGY: The Two Pointer Technique can be thought of as two people working together to find a specific pair of items in a long list, with one person starting from the beginning and the other from the end, and moving towards each other until they find the desired pair.
+
+SOURCE_NOTE: Concepts referenced from general algorithmic principles and problem-solving strategies.

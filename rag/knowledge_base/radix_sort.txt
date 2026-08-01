@@ -1,0 +1,38 @@
+TOPIC: radix sort
+
+DEFINITION: Radix sort is a non-comparative sorting algorithm that sorts integers or strings by processing individual digits or characters from least significant to most significant. This approach allows radix sort to efficiently sort large datasets of integers or strings with a fixed length. It solves the problem of sorting data with a large range of values.
+
+TIME_COMPLEXITY: The time complexity of radix sort is O(nk), where n is the number of elements and k is the number of digits in the radix sort, because it needs to iterate over each digit of each element.
+
+SPACE_COMPLEXITY: The space complexity of radix sort is O(n + k), as it requires additional space to store the buckets for each digit.
+
+USE_WHEN: Radix sort is the right tool when sorting large datasets of integers or strings with a fixed length, as it can take advantage of the structure of the data to achieve high performance. It is particularly useful when the range of input values is large.
+
+AVOID_WHEN: Radix sort is a poor choice when sorting data with a large number of unique elements or variable-length strings, as it can be less efficient than other sorting algorithms like quicksort or mergesort.
+
+EXAMPLE:
+  Initial array: [170, 45, 75, 90, 802, 24, 2, 66]
+  Sorting by least significant digit:
+    0: [170, 90]
+    2: [2, 24]
+    4: [45]
+    5: [75]
+    6: [66]
+    2: [802]
+  Combine: [2, 24, 45, 66, 75, 90, 170, 802]
+  Sorting by next digit:
+    0: [2, 24]
+    1: [170]
+    4: [45]
+    6: [66]
+    7: [75, 90, 802]
+  Combine: [2, 24, 45, 66, 75, 90, 170, 802]
+  Sorting by most significant digit:
+    0: [2, 24, 45, 66, 75, 90]
+    1: [170]
+    8: [802]
+  Final sorted array: [2, 24, 45, 66, 75, 90, 170, 802] 
+
+REAL_WORLD_ANALOGY: Radix sort is similar to sorting a collection of books by their ISBN numbers, where you first sort by the last digit, then the second-to-last, and so on, until you have sorted by the entire number.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of sorting algorithms and data structures.

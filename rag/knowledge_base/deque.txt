@@ -1,0 +1,30 @@
+TOPIC: Deque
+
+DEFINITION: 
+A Deque, short for Double-Ended Queue, is a data structure that allows elements to be added or removed from both the beginning and the end. This makes it particularly useful for applications where elements need to be efficiently inserted or deleted at either end, solving the problem of having to shift all elements when using a regular queue or stack.
+
+TIME_COMPLEXITY: 
+O(1) for adding or removing elements from both ends, as these operations can be performed directly without having to shift other elements, making Deques very efficient for such use cases.
+
+SPACE_COMPLEXITY: 
+O(n), where n is the number of elements stored in the Deque, as each element occupies a certain amount of space in memory.
+
+USE_WHEN: 
+Use a Deque when you need to implement a queue or a stack but also need the flexibility to add or remove elements from both ends efficiently, such as in a browser's history or a text editor's undo/redo functionality.
+
+AVOID_WHEN: 
+Avoid using a Deque when you only need to access elements from one end, as a regular queue or stack would be more straightforward and possibly more efficient, or when random access to elements is necessary, in which case an array or list might be a better choice.
+
+EXAMPLE: 
+Starting with an empty Deque: []
+1. Add 'A' from the front: ['A']
+2. Add 'B' from the back: ['A', 'B']
+3. Add 'C' from the front: ['C', 'A', 'B']
+4. Remove from the back: ['C', 'A']
+5. Add 'D' from the back: ['C', 'A', 'D']
+Result: ['C', 'A', 'D'] 
+
+REAL_WORLD_ANALOGY: 
+A Deque can be thought of like a line of people where new people can join from either the front or the back, and people can leave from either end as well, making it easy to manage the line without having to shift everyone.
+
+SOURCE_NOTE:

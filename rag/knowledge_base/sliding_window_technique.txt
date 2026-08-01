@@ -1,0 +1,23 @@
+TOPIC: Sliding Window Technique
+
+DEFINITION: The Sliding Window Technique is a problem-solving approach used in array or string problems that involves creating a window of elements, which moves over the data structure to find a specific pattern or property. This technique helps to reduce the time complexity by avoiding redundant calculations and focusing on a specific subset of data at a time. It is particularly useful in problems that require finding a maximum, minimum, or specific pattern within a given range.
+
+TIME_COMPLEXITY: O(n), where n is the size of the input array or string, because in the worst case, the window will traverse the entire data structure once.
+
+SPACE_COMPLEXITY: O(1), as the space used does not grow with the size of the input, assuming the window size is constant and does not depend on the input size.
+
+USE_WHEN: This technique is useful when dealing with array or string problems that require finding a specific pattern or property within a given range, such as finding the maximum sum of a subarray of a certain size. It is particularly effective when the problem can be solved by examining a subset of the data at a time.
+
+AVOID_WHEN: The Sliding Window Technique may not be the best choice for problems that require examining each element in isolation or problems with complex dependencies between elements, in which case a different approach such as dynamic programming might be more suitable.
+
+EXAMPLE:
+Consider finding the maximum sum of a subarray of size 3 in the array [1, 2, 3, 4, 5].
+  Initial window: [1, 2, 3], sum = 6
+  -> Move window to the right: [2, 3, 4], sum = 9
+  -> Move window to the right: [3, 4, 5], sum = 12
+  The maximum sum is 12, which is the result of the subarray [3, 4, 5] 
+  Result: 
+
+REAL_WORLD_ANALOGY: The Sliding Window Technique can be compared to looking through a moving frame of a video, where the frame represents the window, and as it moves, it captures different scenes or patterns.
+
+SOURCE_NOTE:

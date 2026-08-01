@@ -1,0 +1,34 @@
+TOPIC: Topological Sort
+
+DEFINITION: 
+A topological sort is an ordering of the vertices in a directed acyclic graph (DAG) such that for every directed edge u -> v, vertex u comes before v in the ordering. This helps solve the problem of ordering tasks or events in a way that respects their dependencies. It's a linear ordering of vertices that preserves the original graph's structure.
+
+TIME_COMPLEXITY: 
+The time complexity of a topological sort is O(V + E), where V is the number of vertices and E is the number of edges, because it involves visiting each vertex and edge once.
+
+SPACE_COMPLEXITY: 
+The space complexity is O(V), as it requires storing the visited vertices and the ordering, which in the worst case can be as large as the number of vertices.
+
+USE_WHEN: 
+Use a topological sort when you need to order a set of tasks or events that have dependencies between them, such as scheduling jobs or courses that have prerequisites. It's particularly useful when the dependencies form a DAG.
+
+AVOID_WHEN: 
+Avoid using a topological sort when the graph contains cycles, as it's not possible to find a valid ordering in such cases; instead, consider using a different algorithm or data structure, like a strongly connected components algorithm.
+
+EXAMPLE: 
+Consider a simple graph with vertices A, B, C, and D, and edges A -> B, A -> C, B -> D, C -> D. A topological sort would order these vertices as follows:
+  - Start with A (no incoming edges)
+  - Add B and C (both have A as a predecessor)
+    [A, B]
+    [A, C]
+  - Add D (has B and C as predecessors)
+    [A, B, D]
+    [A, C, D]
+  The final ordering can be [A, B, C, D] or [A, C, B, D], both are valid 
+  Checkmark: [A, B, C, D] or [A, C, B, D]
+
+REAL_WORLD_ANALOGY: 
+A topological sort is similar to planning a meal, where you need to prepare ingredients in a specific order to ensure that each dish is ready on time and that you're using the ingredients in the right order.
+
+SOURCE_NOTE: 
+Concepts referenced from general graph theory and algorithm design principles.

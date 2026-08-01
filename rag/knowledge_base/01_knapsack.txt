@@ -1,0 +1,37 @@
+TOPIC: 0/1 Knapsack
+
+DEFINITION: 
+The 0/1 Knapsack problem is a classic problem in computer science where you have a set of items, each with a weight and a value, and you need to determine the subset of items to include in a knapsack of limited capacity such that the total value is maximized. This problem solves the issue of optimizing the selection of items when resources are limited. The "0/1" refers to the fact that each item is either included or excluded from the knapsack, with no partial inclusions allowed.
+
+TIME_COMPLEXITY: 
+The time complexity of the 0/1 Knapsack problem is O(nW), where n is the number of items and W is the capacity of the knapsack. This is because the problem is typically solved using dynamic programming, which involves filling up a 2D table of size n x W.
+
+SPACE_COMPLEXITY: 
+The space complexity of the 0/1 Knapsack problem is O(nW), which is used to store the 2D table that keeps track of the maximum value that can be obtained with a given capacity and number of items.
+
+USE_WHEN: 
+The 0/1 Knapsack problem is useful when you need to make a selection from a set of items, each with its own value and cost, and you have limited resources. This problem is particularly relevant in scenarios such as budgeting, resource allocation, and investment decisions.
+
+AVOID_WHEN: 
+You should avoid using the 0/1 Knapsack problem when the items can be divided or when the cost of an item is not directly proportional to its value, in which case other problems like the Fractional Knapsack problem may be more suitable.
+
+EXAMPLE: 
+Suppose we have a knapsack with a capacity of 5 units and the following items: 
+  - Item A: weight 2, value 10
+  - Item B: weight 3, value 8
+  - Item C: weight 1, value 5
+We can solve this problem using dynamic programming as follows:
+  - Initialize a table with zeros: 
+    [0, 0, 0, 0, 0, 0]
+  - Fill up the table:
+    - For Item A: [0, 0, 10, 10, 10, 10]
+    - For Item B: [0, 0, 10, 10, 10, 18]
+    - For Item C: [0, 5, 10, 15, 15, 18]
+  The maximum value we can get is 18, which is obtained by including Item B and Item C: 
+
+CHECKMARK: 
+
+REAL_WORLD_ANALOGY: 
+The 0/1 Knapsack problem is similar to going on a trip and having to pack a suitcase with limited space, where you need to decide which items to bring and which to leave behind in order to maximize your overall satisfaction.
+
+SOURCE_NOTE:

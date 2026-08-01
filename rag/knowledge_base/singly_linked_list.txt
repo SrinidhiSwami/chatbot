@@ -1,0 +1,31 @@
+TOPIC: Singly Linked List
+
+DEFINITION: 
+A singly linked list is a linear data structure where each element, or node, contains a value and a reference, or link, to the next node in the list. This allows for efficient insertion and deletion of nodes at any point in the list, solving the problem of dynamic memory allocation and node rearrangement. It's particularly useful when the list is constantly changing.
+
+TIME_COMPLEXITY: 
+The time complexity of a singly linked list is O(1) for insertion and deletion at the beginning of the list, but O(n) for insertion and deletion at the end or at a specific position, where n is the number of nodes in the list.
+
+SPACE_COMPLEXITY: 
+The space complexity of a singly linked list is O(n), where n is the number of nodes in the list, as each node requires a constant amount of space to store its value and the reference to the next node.
+
+USE_WHEN: 
+A singly linked list is the right tool when you need to frequently insert or delete nodes at arbitrary positions in the list, and memory efficiency is a concern. This data structure is particularly useful in scenarios where the list is constantly changing, such as in a database query result set.
+
+AVOID_WHEN: 
+A singly linked list is a poor choice when you need to frequently access nodes at arbitrary positions in the list, as this operation can be slow due to the need to traverse the list from the beginning. In such cases, a doubly linked list or an array-based data structure may be more suitable.
+
+EXAMPLE: 
+Suppose we have a singly linked list with the following nodes: [1] -> [2] -> [3]. If we want to insert a new node with value 4 at the end of the list, the steps would be:
+  Start with the list: [1] -> [2] -> [3]
+  Create a new node: [4]
+  Traverse the list to find the last node: [1] -> [2] -> [3]
+  Update the reference of the last node to point to the new node: [1] -> [2] -> [3] -> [4]
+  The resulting list is: [1] -> [2] -> [3] -> [4] 
+  Checkmark: The new node is now part of the list.
+
+REAL_WORLD_ANALOGY: 
+A singly linked list can be thought of as a train with cars, where each car represents a node and the connection between cars represents the link between nodes. Just as you can add or remove cars from the train, you can insert or delete nodes from the list.
+
+SOURCE_NOTE: 
+Concepts referenced from general data structures and algorithms principles.

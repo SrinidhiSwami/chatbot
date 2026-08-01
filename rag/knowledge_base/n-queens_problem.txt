@@ -1,0 +1,43 @@
+TOPIC: N-Queens Problem
+
+DEFINITION: The N-Queens Problem is a classic problem in computer science that involves placing N queens on an NxN chessboard such that no two queens attack each other. This problem is a classic example of a constraint satisfaction problem, where the goal is to find a configuration that satisfies a set of constraints.
+
+TIME_COMPLEXITY: The time complexity of the N-Queens Problem is O(N!) in the worst case, as there are N! possible configurations of the queens on the board, and in the worst case, we may need to explore all of them to find a solution.
+
+SPACE_COMPLEXITY: The space complexity is O(N), as we need to store the current configuration of the queens on the board, which requires O(N) space.
+
+USE_WHEN: The N-Queens Problem is a useful tool when we need to solve a constraint satisfaction problem with a small number of variables, and we can afford to use a brute-force approach to find a solution. This problem is also useful for learning about backtracking algorithms.
+
+AVOID_WHEN: The N-Queens Problem is a poor choice when we need to solve a large-scale constraint satisfaction problem, as the time complexity is exponential in the number of variables, and a more efficient approach such as constraint programming or local search may be more suitable.
+
+EXAMPLE:
+  Start with an empty 4x4 chessboard:
+  [ . . . . ]
+  [ . . . . ]
+  [ . . . . ]
+  [ . . . . ]
+  Place the first queen in the first row:
+  [ Q . . . ]
+  [ . . . . ]
+  [ . . . . ]
+  [ . . . . ]
+  Place the second queen in the third column of the second row:
+  [ Q . . . ]
+  [ . . Q . ]
+  [ . . . . ]
+  [ . . . . ]
+  Place the third queen in the second column of the third row:
+  [ Q . . . ]
+  [ . . Q . ]
+  [ . Q . . ]
+  [ . . . . ]
+  Place the fourth queen in the fourth column of the fourth row:
+  [ Q . . . ]
+  [ . . Q . ]
+  [ . Q . . ]
+  [ . . . Q ]
+  Checkmark: This is a valid solution to the 4-Queens Problem.
+
+REAL_WORLD_ANALOGY: The N-Queens Problem is similar to planning a seating arrangement for a dinner party, where we need to seat a group of people at a table such that no two people who don't get along are seated next to each other.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of constraint satisfaction problems and backtracking algorithms.

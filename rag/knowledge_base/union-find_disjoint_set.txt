@@ -1,0 +1,31 @@
+TOPIC: Union-Find (Disjoint Set)
+
+DEFINITION: 
+The Union-Find data structure, also known as Disjoint Set, is a way to keep track of a collection of elements that are divided into distinct groups, or sets. It helps solve the problem of determining whether two elements belong to the same set and allows for efficiently merging sets.
+
+TIME_COMPLEXITY: 
+The time complexity of Union-Find operations is nearly constant, O(α(n)), where α(n) is the inverse Ackermann function, which grows very slowly. This is because the operations are optimized using path compression and union by rank.
+
+SPACE_COMPLEXITY: 
+The space complexity is O(n), where n is the number of elements, as each element needs to be stored in the data structure.
+
+USE_WHEN: 
+Use Union-Find when you need to manage a collection of elements that are divided into distinct groups and need to efficiently determine whether two elements are in the same group or merge groups. This is particularly useful in scenarios like network connectivity or social network analysis.
+
+AVOID_WHEN: 
+Avoid using Union-Find when dealing with complex relationships between elements that require more sophisticated data structures, such as graphs with weighted edges, and instead opt for a data structure like an adjacency list or matrix.
+
+EXAMPLE: 
+Suppose we have a set of friends [A, B, C, D] and we want to track their social connections:
+  Initially, each friend is in their own set: [A], [B], [C], [D]
+  If A and B are friends, we union them: [A, B], [C], [D]
+  If C and D are friends, we union them: [A, B], [C, D]
+  If B and C are friends, we union [A, B] and [C, D]: [A, B, C, D]
+  Now, if we check if A and D are in the same set, the answer is yes 
+  Result: All friends are now in one set, indicating they are all connected 
+
+REAL_WORLD_ANALOGY: 
+The Union-Find data structure is similar to how people form and merge social cliques, where initially separate groups of friends may eventually become connected through mutual acquaintances.
+
+SOURCE_NOTE: 
+Concepts referenced from general knowledge of data structures and algorithms, synthesized for clarity and simplicity.

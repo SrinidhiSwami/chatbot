@@ -1,0 +1,32 @@
+TOPIC: Heap (Min/Max)
+
+DEFINITION: 
+A heap is a specialized tree-based data structure that satisfies the heap property, where the parent node is either greater than (max heap) or less than (min heap) its child nodes, allowing for efficient extraction of the maximum or minimum element. This property makes heaps particularly useful for solving problems that require frequent insertion and removal of the largest or smallest item.
+
+TIME_COMPLEXITY: 
+The time complexity of heap operations is O(log n) for insertion and deletion, as the heap needs to be rebalanced after these operations, while extraction of the maximum or minimum element is O(1) since it's always at the root.
+
+SPACE_COMPLEXITY: 
+The space complexity of a heap is O(n), where n is the number of elements in the heap, as each element occupies a single node in the tree.
+
+USE_WHEN: 
+Heaps are the right tool when you need to efficiently manage a collection of items and frequently extract the largest or smallest item, such as in priority queues or event handling systems. They're particularly useful when the collection is constantly changing.
+
+AVOID_WHEN: 
+Heaps are a poor choice when you need to search for arbitrary elements or perform range queries, as the tree structure doesn't support these operations efficiently; in such cases, a balanced search tree like an AVL tree or a hash table might be more suitable.
+
+EXAMPLE: 
+Suppose we have a min heap with the following elements: [5, 3, 8, 2, 9]. To insert a new element 1, we first add it to the end: [5, 3, 8, 2, 9, 1]. Then, we bubble it up to its correct position: 
+  [5, 3, 8, 2, 9, 1] 
+    -> [5, 3, 8, 2, 9] 
+      -> swap 1 with 2: [5, 3, 8, 1, 9] 
+        -> swap 1 with 3: [5, 1, 8, 3, 9] 
+          -> swap 1 with 5: [1, 5, 8, 3, 9]. 
+The resulting min heap is: [1, 5, 8, 3, 9] 
+Checkmark: the smallest element 1 is now at the root.
+
+REAL_WORLD_ANALOGY: 
+A heap can be thought of as a pile of boxes, where the largest or smallest box is always on top and easily accessible, and when a new box is added, it's placed at the bottom and then moved up to its correct position based on its size.
+
+SOURCE_NOTE: 
+Concepts referenced from general knowledge of data structures and algorithms.

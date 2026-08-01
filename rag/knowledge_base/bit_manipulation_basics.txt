@@ -1,0 +1,24 @@
+TOPIC: Bit Manipulation Basics
+
+DEFINITION: Bit manipulation is a technique used to perform operations on the binary representation of numbers, allowing for efficient and low-level control over data. It solves problems that require direct access and modification of individual bits or groups of bits within a binary number. This is particularly useful in situations where memory or computational resources are limited.
+
+TIME_COMPLEXITY: O(1) - Bit manipulation operations are typically constant time because they involve simple bitwise operations that do not depend on the size of the input.
+
+SPACE_COMPLEXITY: O(1) - The space complexity is constant because bit manipulation operations usually only require a small, fixed amount of space to store the input and output values.
+
+USE_WHEN: Bit manipulation is the right tool when working with low-level data representations, such as flags, masks, or bit fields, and when performing operations like setting, clearing, or toggling individual bits. It is also useful when optimizing code for performance or memory usage.
+
+AVOID_WHEN: Bit manipulation is a poor choice when working with high-level abstractions or complex data structures, and when readability and maintainability are more important than performance. In such cases, using higher-level constructs and libraries may be more appropriate.
+
+EXAMPLE:
+  Start with the binary number: 1010
+  Apply a bitwise AND operation with the mask: 1100
+    1010
+&   1100
+  ----
+    1000 
+  The result is: 1000 
+
+REAL_WORLD_ANALOGY: Bit manipulation is similar to working with a combination lock, where each bit represents a specific switch that can be turned on or off to achieve a desired outcome.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of computer science and programming principles.

@@ -1,0 +1,42 @@
+TOPIC: Backtracking Overview
+
+DEFINITION: 
+Backtracking is a problem-solving strategy used in algorithms to find a solution by exploring all possible options in a systematic way. It involves recursively trying different paths until a valid solution is found, and if a path does not lead to a solution, it backtracks to the previous step and tries another path. This approach is particularly useful for solving constraint satisfaction problems.
+
+TIME_COMPLEXITY: 
+The time complexity of backtracking algorithms can vary, but in the worst case, it is typically O(n!), where n is the number of options to choose from, because it may need to explore all possible combinations. The average and best cases depend on the specific problem and the order in which options are explored.
+
+SPACE_COMPLEXITY: 
+The space complexity of backtracking algorithms is usually O(n), where n is the maximum depth of the recursion tree, because that's how much space is needed to store the current path being explored.
+
+USE_WHEN: 
+Backtracking is the right tool to use when dealing with problems that have multiple possible solutions and require exploring all options in a systematic way, such as puzzles, scheduling, or resource allocation problems. It's particularly useful when the problem can be broken down into smaller sub-problems and solved recursively.
+
+AVOID_WHEN: 
+Backtracking is a poor choice for problems that have a very large solution space or require finding the optimal solution quickly, because it can be slow and inefficient. In such cases, other algorithms like dynamic programming or greedy algorithms may be more suitable.
+
+EXAMPLE: 
+Suppose we want to find all possible ways to arrange the letters A, B, and C. We can use backtracking to solve this problem:
+  Start with an empty string: []
+  Try adding A: [A]
+    Try adding B: [A, B]
+      Try adding C: [A, B, C] 
+    Try adding C: [A, C]
+      Try adding B: [A, C, B] 
+  Try adding B: [B]
+    Try adding A: [B, A]
+      Try adding C: [B, A, C] 
+    Try adding C: [B, C]
+      Try adding A: [B, C, A] 
+  Try adding C: [C]
+    Try adding A: [C, A]
+      Try adding B: [C, A, B] 
+    Try adding B: [C, B]
+      Try adding A: [C, B, A] 
+The final solutions are: [A, B, C] , [A, C, B] , [B, A, C] , [B, C, A] , [C, A, B] , [C, B, A] 
+
+REAL_WORLD_ANALOGY: 
+Backtracking is similar to trying different routes to reach a destination, where you explore each path until you find the one that leads you to your goal, and if a path doesn't work out, you go back to the previous intersection and try another route.
+
+SOURCE_NOTE: 
+Concepts referenced from general knowledge of algorithms and problem-solving strategies.

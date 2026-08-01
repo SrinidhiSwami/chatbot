@@ -1,0 +1,34 @@
+TOPIC: Fractional Knapsack
+
+DEFINITION: The Fractional Knapsack problem is a classic problem in computer science where we have a set of items, each with a weight and a value, and a knapsack with a limited capacity. The goal is to determine the optimal subset of items to include in the knapsack to maximize the total value while not exceeding the knapsack's capacity, with the added twist that items can be taken fractionally. This problem solves the issue of optimizing resource allocation when the resources are limited and the items can be divided.
+
+TIME_COMPLEXITY: O(n log n) in the worst case, due to the sorting of items based on their value-to-weight ratio, which is necessary to find the optimal solution.
+
+SPACE_COMPLEXITY: O(n) for storing the items and their corresponding values and weights.
+
+USE_WHEN: The Fractional Knapsack problem is the right tool to use when we need to allocate limited resources to a set of items with different values and weights, and the items can be divided into smaller parts. This is particularly useful in scenarios such as portfolio optimization or resource allocation in financial markets.
+
+AVOID_WHEN: The Fractional Knapsack problem is a poor choice when the items cannot be divided, in which case the 0/1 Knapsack problem is more suitable. It's also not the best choice when the number of items is very large and the knapsack capacity is relatively small, as the sorting step can become computationally expensive.
+
+EXAMPLE:
+  Suppose we have a knapsack with a capacity of 10 units and the following items:
+    - Item A: weight 5, value 30
+    - Item B: weight 3, value 20
+    - Item C: weight 2, value 15
+  First, we sort the items by their value-to-weight ratio:
+    - Item C: 7.5 (15/2)
+    - Item B: 6.67 (20/3)
+    - Item A: 6 (30/5)
+  Then, we start filling the knapsack with the item with the highest ratio:
+    - Take all of Item C (2 units, value 15)
+      -> Knapsack: [Item C], capacity left: 8
+    - Take all of Item B (3 units, value 20)
+      -> Knapsack: [Item C, Item B], capacity left: 5
+    - Take 5/5 of Item A (5 units, value 30)
+      -> Knapsack: [Item C, Item B, Item A], capacity left: 0
+  The total value of the items in the knapsack is: 15 + 20 + 30 = 65 
+  Checkmark: 
+
+REAL_WORLD_ANALOGY: The Fractional Knapsack problem is similar to deciding how to allocate your budget to different investments, such as stocks or bonds, where you can invest a fraction of your budget in each option.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of algorithms and data structures.

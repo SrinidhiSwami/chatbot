@@ -1,0 +1,41 @@
+TOPIC: Activity Selection Problem
+
+DEFINITION: The Activity Selection Problem is a classic problem in computer science and operations research that involves selecting the maximum number of activities that can be performed by a single person or resource, given a set of activities with start and end times. The goal is to choose the activities that do not conflict with each other, meaning that the end time of one activity is less than or equal to the start time of the next activity. This problem is useful in a variety of real-world scenarios, such as scheduling meetings or tasks.
+
+TIME_COMPLEXITY: O(n log n) due to the sorting of activities by their end times, which is necessary to apply the greedy algorithm that solves the problem.
+
+SPACE_COMPLEXITY: O(n) for storing the list of activities, where n is the number of activities.
+
+USE_WHEN: This problem is the right tool when you need to schedule a set of tasks or activities that have specific start and end times, and you want to maximize the number of activities that can be performed without any conflicts. It is particularly useful when the activities are mutually exclusive, meaning that only one activity can be performed at a time.
+
+AVOID_WHEN: This problem is a poor choice when the activities are not mutually exclusive, or when there are additional constraints that need to be considered, such as resource availability or priority levels. In such cases, more advanced scheduling algorithms or techniques, such as dynamic programming or integer programming, may be more suitable.
+
+EXAMPLE:
+Consider the following set of activities with their start and end times:
+  [1] (1, 4)
+  [2] (3, 5)
+  [3] (0, 6)
+  [4] (5, 7)
+  [5] (3, 8)
+  [6] (5, 9)
+  [7] (6, 10)
+First, sort the activities by their end times:
+  [1] (1, 4)
+  [2] (3, 5)
+  [4] (5, 7)
+  [7] (6, 10)
+  [5] (3, 8)
+  [6] (5, 9)
+  [3] (0, 6)
+Then, apply the greedy algorithm:
+  Select [1] (1, 4)
+  Select [4] (5, 7)
+  Select [7] (6, 10) is not selected because it conflicts with [4]
+The final selected activities are: 
+  [1] (1, 4)
+  [4] (5, 7)
+  Checkmark: The maximum number of non-conflicting activities is 2.
+
+REAL_WORLD_ANALOGY: The Activity Selection Problem is similar to scheduling meetings in a conference room, where you want to maximize the number of meetings that can be held without any conflicts or overlaps.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of greedy algorithms and scheduling problems.

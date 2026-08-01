@@ -1,0 +1,24 @@
+TOPIC: Merge Sort
+
+DEFINITION: Merge sort is a popular sorting algorithm that divides a list of elements into smaller sublists, sorts each sublist, and then merges the sorted sublists to produce a single, sorted list. This approach helps solve the problem of efficiently sorting large datasets by breaking them down into more manageable pieces. It's particularly useful for sorting lists that are too large to fit into memory.
+
+TIME_COMPLEXITY: The time complexity of merge sort is O(n log n) in all cases (best, average, and worst), because the algorithm always divides the list in half and sorts each half recursively, resulting in a logarithmic number of levels and a linear amount of work at each level.
+
+SPACE_COMPLEXITY: The space complexity of merge sort is O(n), because the algorithm needs to create temporary arrays to hold the merged sublists, and in the worst case, it may need to create an array of the same size as the original list.
+
+USE_WHEN: Merge sort is a good choice when you need to sort a large list of elements and you have enough extra memory to hold the temporary arrays. It's also a good choice when stability is important, because merge sort is a stable sorting algorithm.
+
+AVOID_WHEN: Merge sort may not be the best choice when memory is limited, because it requires extra space to hold the temporary arrays. In such cases, an in-place sorting algorithm like quicksort or heapsort may be a better choice.
+
+EXAMPLE:
+  Initial list: [5, 2, 8, 3, 1, 6, 4]
+    Divide into sublists: [5, 2, 8, 3] and [1, 6, 4]
+      Divide again: [5, 2] and [8, 3] and [1, 6] and [4]
+        Sort each sublist: [2, 5] and [3, 8] and [1, 6] and [4]
+      Merge sublists: [2, 3, 5, 8] and [1, 4, 6]
+    Merge final sublists: [1, 2, 3, 4, 5, 6, 8] 
+  Result: [1, 2, 3, 4, 5, 6, 8] 
+
+REAL_WORLD_ANALOGY: Merge sort is like sorting a large stack of papers by dividing the stack into smaller piles, sorting each pile, and then merging the sorted piles into a single, organized stack.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of algorithms and data structures.

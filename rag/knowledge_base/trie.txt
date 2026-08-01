@@ -1,0 +1,59 @@
+TOPIC: Trie
+
+DEFINITION: 
+A Trie, also known as a prefix tree, is a data structure that efficiently stores and retrieves a collection of strings by organizing them in a tree-like structure. It solves the problem of quickly finding all strings that start with a given prefix, making it useful for tasks like autocomplete and spell-checking.
+
+TIME_COMPLEXITY: 
+The time complexity of searching, inserting, and deleting operations in a Trie is O(m), where m is the length of the string being searched, inserted, or deleted, because each operation involves traversing the Trie from the root to a leaf node.
+
+SPACE_COMPLEXITY: 
+The space complexity of a Trie is O(n*m), where n is the number of strings stored and m is the average length of the strings, because each node in the Trie stores a set of child nodes and a flag indicating whether the node represents the end of a string.
+
+USE_WHEN: 
+Use a Trie when you need to store a large number of strings and quickly retrieve all strings that start with a given prefix, such as in autocomplete or spell-checking applications. It's also useful when you need to validate input strings against a set of valid strings.
+
+AVOID_WHEN: 
+Avoid using a Trie when you need to store a small number of very long strings, because the space required to store the Trie can be excessive; in such cases, a simple array or linked list of strings may be more efficient. 
+
+EXAMPLE: 
+Suppose we want to store the strings "cat", "car", and "dog" in a Trie:
+  - Start with an empty Trie: []
+  - Insert "cat": 
+    [root]
+     |
+     -- 'c'
+        |
+        -- 'a'
+           |
+           -- 't' (end of string)
+  - Insert "car": 
+    [root]
+     |
+     -- 'c'
+        |
+        -- 'a'
+           |
+           -- 'r' (end of string)
+           -- 't' (end of string)
+  - Insert "dog": 
+    [root]
+     |
+     -- 'c'
+        |
+        -- 'a'
+           |
+           -- 'r' (end of string)
+           -- 't' (end of string)
+     -- 'd'
+        |
+        -- 'o'
+           |
+           -- 'g' (end of string)
+  - Search for strings starting with "ca": 
+    [found: "cat", "car"] 
+Result: 
+
+REAL_WORLD_ANALOGY: 
+A Trie is similar to a phonebook where all names starting with the same letter are grouped together, making it easy to find all names starting with a given letter.
+
+SOURCE_NOTE:

@@ -1,0 +1,41 @@
+TOPIC: Floyd-Warshall Algorithm
+
+DEFINITION: 
+The Floyd-Warshall algorithm is a dynamic programming approach used to find the shortest path between all pairs of vertices in a weighted graph. It solves the all-pairs shortest paths problem, which is essential in various applications such as network routing and traffic optimization. This algorithm can handle both positive and negative weight edges.
+
+TIME_COMPLEXITY: 
+The time complexity of the Floyd-Warshall algorithm is O(V^3), where V is the number of vertices in the graph. This is because the algorithm involves three nested loops, each iterating over all vertices.
+
+SPACE_COMPLEXITY: 
+The space complexity is O(V^2), which is used to store the distance matrix that keeps track of the shortest distances between all pairs of vertices.
+
+USE_WHEN: 
+Use the Floyd-Warshall algorithm when you need to find the shortest path between all pairs of vertices in a weighted graph, especially when the graph is dense or when you need to handle negative weight edges. This algorithm is particularly useful in applications where the graph is relatively small and the all-pairs shortest paths are required.
+
+AVOID_WHEN: 
+Avoid using the Floyd-Warshall algorithm for very large graphs or sparse graphs, as its cubic time complexity can be inefficient. In such cases, consider using other algorithms like Dijkstra's or Bellman-Ford, which are more efficient for single-source shortest paths or sparse graphs.
+
+EXAMPLE: 
+Consider a graph with vertices A, B, C, and the following edges:
+  A -> B (weight: 2)
+  B -> C (weight: 3)
+  A -> C (weight: 5)
+The distance matrix is initially:
+  [0, 2, inf]
+  [inf, 0, 3]
+  [inf, inf, 0]
+After applying the Floyd-Warshall algorithm:
+  1. Consider vertex A: no changes
+  2. Consider vertex B: update A->C through B (2+3=5), but A->C is already 5, so no change
+  3. Consider vertex C: update A->C through C (2+0=2) is not possible since C is not between A and B, but update B->C through C (3+0=3) is not better, so no change
+The final distance matrix is:
+  [0, 2, 5]
+  [inf, 0, 3]
+  [inf, inf, 0]
+  The shortest path from A to C is through B with a total weight of 5 
+ 
+
+REAL_WORLD_ANALOGY: 
+The Floyd-Warshall algorithm can be thought of as finding the shortest route between all pairs of cities in a road network, similar to how a GPS navigation system calculates the fastest route between two points.
+
+SOURCE_NOTE:

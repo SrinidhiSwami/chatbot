@@ -1,0 +1,29 @@
+TOPIC: BFS
+
+DEFINITION: 
+Breadth-First Search (BFS) is a graph traversal algorithm that explores all the nodes at a given depth level before moving on to the next level, solving the problem of finding the shortest path between two nodes in an unweighted graph. It's particularly useful for searching graphs or trees level by level, starting from a given source node. This approach ensures that the algorithm visits all the nodes closest to the source before moving further away.
+
+TIME_COMPLEXITY: 
+The time complexity of BFS is O(V + E), where V represents the number of vertices (nodes) and E represents the number of edges, because in the worst case, the algorithm visits every node and edge once.
+
+SPACE_COMPLEXITY: 
+The space complexity of BFS is O(V), as the algorithm uses a queue to store nodes to be visited, and in the worst case, the queue can hold all the nodes at the deepest level.
+
+USE_WHEN: 
+BFS is the right tool when you need to find the shortest path in an unweighted graph or when you want to traverse a graph level by level, such as in web crawlers or social network friend suggestions. It's particularly useful when the graph is very large and you want to avoid the overhead of more complex algorithms.
+
+AVOID_WHEN: 
+BFS is a poor choice when dealing with very deep graphs or trees, as it can be slow and memory-intensive, and in such cases, a depth-first search (DFS) or more specialized algorithms like Dijkstra's or A* might be more suitable.
+
+EXAMPLE: 
+Consider a graph with nodes A, B, C, D, and E, where A is connected to B and C, B is connected to D, and C is connected to E. A BFS traversal starting from A would visit the nodes in the following order:
+  A
+  -> B, C
+  -> D, E
+The final result is a visited set {A, B, C, D, E} 
+
+REAL_WORLD_ANALOGY: 
+BFS can be thought of as exploring a city by first visiting all the neighboring houses, then moving on to the next block, and so on, similar to how a fire department might search a neighborhood.
+
+SOURCE_NOTE: 
+Concepts referenced from general knowledge of graph traversal algorithms.

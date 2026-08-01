@@ -1,0 +1,31 @@
+TOPIC: Circular Linked List
+
+DEFINITION: 
+A circular linked list is a type of data structure where the last node points back to the first node, forming a circle. This structure is useful for applications that require efficient insertion and deletion of nodes at any position, as well as traversing the list in a continuous loop. It solves the problem of having to manually handle the connection between the last and first nodes in a traditional linked list.
+
+TIME_COMPLEXITY: 
+The time complexity of a circular linked list is O(n) for operations like insertion, deletion, and traversal, where n is the number of nodes in the list. This is because in the worst-case scenario, the entire list needs to be traversed to find the desired node or to complete the operation.
+
+SPACE_COMPLEXITY: 
+The space complexity of a circular linked list is O(n), where n is the number of nodes in the list. This is because each node in the list requires a constant amount of space to store its value and the reference to the next node.
+
+USE_WHEN: 
+A circular linked list is useful when implementing a buffer or a queue with a fixed size, where the last element is connected to the first element. It's also useful in applications that require efficient insertion and deletion of nodes at any position, such as a music playlist or a browser's history.
+
+AVOID_WHEN: 
+A circular linked list is a poor choice when the application requires random access to nodes, as this would require traversing the entire list to find the desired node. In such cases, a different data structure like an array or a tree would be more suitable.
+
+EXAMPLE: 
+Suppose we have a circular linked list with the nodes [1] -> [2] -> [3] -> [1]. If we want to insert a new node [4] after [2], the steps would be:
+  [1] -> [2] -> [3] -> [1]
+  Insert [4] after [2]: 
+    [1] -> [2] -> [4] -> [3] -> [1]
+  The resulting list is: 
+    [1] -> [2] -> [4] -> [3] -> [1] 
+Result: 
+
+REAL_WORLD_ANALOGY: 
+A circular linked list can be thought of as a merry-go-round, where the last horse is connected to the first horse, forming a continuous loop. Just as you can get on or off the merry-go-round at any horse, you can insert or delete nodes at any position in a circular linked list.
+
+SOURCE_NOTE: 
+Concepts referenced from general knowledge of data structures and algorithms.

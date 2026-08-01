@@ -1,0 +1,34 @@
+TOPIC: Segment Tree
+
+DEFINITION: A segment tree is a binary tree data structure that allows for efficient querying and updating of ranges within an array. It solves the problem of performing range queries, such as finding the sum or minimum value within a range, in logarithmic time. This is particularly useful when dealing with large datasets and frequent range queries.
+
+TIME_COMPLEXITY: The time complexity of segment tree operations is O(log n) for both query and update operations, where n is the size of the input array. This is because each node in the tree represents a range of values, and traversing the tree to find a specific range takes logarithmic time.
+
+SPACE_COMPLEXITY: The space complexity of a segment tree is O(n), as the tree requires additional space to store the range information for each node.
+
+USE_WHEN: Use a segment tree when you need to perform frequent range queries on a large dataset, such as finding the sum or minimum value within a range. This data structure is particularly useful when the range queries are overlapping or when the dataset is too large to fit into memory.
+
+AVOID_WHEN: Avoid using a segment tree when the dataset is small or when the range queries are non-overlapping, as the overhead of creating and maintaining the tree may outweigh the benefits. In such cases, a simple array or a hash table may be a more suitable choice.
+
+EXAMPLE:
+Suppose we have an array [1, 3, 5, 7, 9] and we want to find the sum of the range [2, 4].
+  Create the segment tree:
+    [1, 3, 5, 7, 9]
+     /         \
+  [1, 3]       [5, 7, 9]
+  /   \       /     \
+[1] [3]   [5]   [7, 9]
+             /     \
+          [7]     [9]
+  To find the sum of the range [2, 4], we traverse the tree:
+  Start at the root [1, 3, 5, 7, 9]
+  -> Go to the right child [5, 7, 9]
+  -> Go to the left child [5]
+  -> Go to the right child [7, 9]
+  -> Go to the left child [7]
+  The sum of the range [2, 4] is 5 + 7 = 12 
+  Checkmark: The result is 12.
+
+REAL_WORLD_ANALOGY: A segment tree can be thought of as a hierarchical filing system, where each folder represents a range of files, and querying a range is like finding a specific folder and its contents.
+
+SOURCE_NOTE:

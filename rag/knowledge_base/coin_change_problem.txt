@@ -1,0 +1,32 @@
+TOPIC: Coin Change Problem
+
+DEFINITION: 
+The Coin Change Problem is a classic problem in dynamic programming that involves finding the minimum number of coins of different denominations needed to make a certain amount of change. It solves the problem of making change for a given amount using the fewest number of coins possible. This problem is commonly encountered in real-world scenarios where we need to find the most efficient way to make change.
+
+TIME_COMPLEXITY: 
+The time complexity of the Coin Change Problem is O(amount * number_of_coins), where amount is the target amount and number_of_coins is the number of different coin denominations available. This is because we need to fill up a table of size amount * number_of_coins to store the minimum number of coins needed for each amount.
+
+SPACE_COMPLEXITY: 
+The space complexity of the Coin Change Problem is O(amount), as we need to store the minimum number of coins needed for each amount from 0 to the target amount.
+
+USE_WHEN: 
+The Coin Change Problem is useful when we need to find the minimum number of items of different sizes that add up to a certain total, such as making change or packing items of different sizes into a container. This problem can be applied to various scenarios where we need to optimize the number of items used.
+
+AVOID_WHEN: 
+The Coin Change Problem is not suitable for scenarios where the number of items is very large or the item sizes are continuous, as the dynamic programming approach may not be efficient in such cases. In these scenarios, other optimization techniques such as greedy algorithms or linear programming may be more suitable.
+
+EXAMPLE: 
+Suppose we have coins of denominations 1, 2, and 5, and we want to make change for 6.
+  - Initialize a table: [0, inf, inf, inf, inf, inf, inf]
+  - Fill the table:
+    - For coin 1: [0, 1, 2, 3, 4, 5, 6]
+    - For coin 2: [0, 1, 1, 2, 2, 3, 3]
+    - For coin 5: [0, 1, 1, 2, 2, 1, 2]
+  - The minimum number of coins needed to make change for 6 is 2 (5 + 1) 
+  - Result: 
+
+REAL_WORLD_ANALOGY: 
+The Coin Change Problem is similar to a cashier trying to give a customer the correct change using the fewest number of bills and coins possible, or a shopper trying to pack items of different sizes into a bag with the least amount of empty space.
+
+SOURCE_NOTE: 
+Concepts referenced from general knowledge of dynamic programming and optimization techniques.

@@ -1,0 +1,29 @@
+TOPIC: Longest Increasing Subsequence
+
+DEFINITION: The Longest Increasing Subsequence (LIS) problem is a classic problem in computer science that involves finding the longest subsequence of a given sequence where each element is greater than its previous element. This problem is useful for identifying patterns in data where order matters, such as in time series analysis or genetic sequencing. It solves the problem of extracting a meaningful subset of data that shows a consistent increasing trend.
+
+TIME_COMPLEXITY: The time complexity of the Longest Increasing Subsequence problem is O(n^2) in the worst case, where n is the length of the input sequence, because it involves comparing each element with every other element. However, using dynamic programming, the time complexity can be improved to O(n log n).
+
+SPACE_COMPLEXITY: The space complexity is O(n), which is used to store the lengths of the longest increasing subsequences ending at each position.
+
+USE_WHEN: The Longest Increasing Subsequence is the right tool when you need to identify a pattern in a sequence of data where each element is related to its previous element, such as in financial analysis or signal processing. It's particularly useful when the sequence has a mix of increasing and decreasing trends.
+
+AVOID_WHEN: Avoid using the Longest Increasing Subsequence when the sequence is very large and the elements are mostly random or uncorrelated, as the algorithm's time complexity can become impractical. In such cases, consider using approximate algorithms or heuristics that can provide a good trade-off between accuracy and computational efficiency.
+
+EXAMPLE:
+  Start with the sequence: [10, 22, 9, 33, 21, 50]
+  Initialize LIS: [1, 1, 1, 1, 1, 1]
+  Compare elements:
+    10 < 22, update LIS: [1, 2, 1, 1, 1, 1]
+    10 < 9, no update
+    22 > 9, update LIS: [1, 2, 1, 1, 1, 1]
+    9 < 33, update LIS: [1, 2, 1, 3, 1, 1]
+    22 < 33, update LIS: [1, 2, 1, 3, 1, 1]
+    9 < 21, update LIS: [1, 2, 1, 3, 2, 1]
+    33 > 21, no update
+    21 < 50, update LIS: [1, 2, 1, 3, 2, 4]
+  The longest increasing subsequence is: [10, 22, 33, 50] 
+
+REAL_WORLD_ANALOGY: The Longest Increasing Subsequence problem is similar to finding the longest sequence of good weather days in a year, where each day's weather is compared to the previous day's to determine if it's an improvement.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of dynamic programming and sequence analysis.

@@ -1,0 +1,28 @@
+TOPIC: Longest Common Subsequence
+
+DEFINITION: The Longest Common Subsequence (LCS) problem is a classic problem in computer science that involves finding the longest sequence of characters or elements that is common to two or more sequences. It solves the problem of identifying the longest contiguous or non-contiguous substring that appears in multiple sequences, which has numerous applications in data comparison and analysis.
+
+TIME_COMPLEXITY: The time complexity of the LCS problem is O(m*n), where m and n are the lengths of the two input sequences, because the problem is typically solved using dynamic programming, which involves filling a 2D table of size m x n.
+
+SPACE_COMPLEXITY: The space complexity is O(m*n), which is used to store the 2D table that keeps track of the lengths of common subsequences.
+
+USE_WHEN: The LCS problem is useful when comparing two or more sequences to identify similarities or patterns, such as in bioinformatics, data compression, or plagiarism detection. It is particularly useful when the sequences are long and the common subsequences are short.
+
+AVOID_WHEN: The LCS problem may not be the best choice when the sequences are very short or when the common subsequences are very long, as the problem can be solved more efficiently using other methods, such as brute force or suffix trees.
+
+EXAMPLE:
+  Sequence 1: [A, B, C, D, E]
+  Sequence 2: [A, C, E, F, G]
+  Step 1: Initialize a 2D table to store the lengths of common subsequences
+    [0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0]
+  Step 2: Fill the table using dynamic programming
+    [1, 1, 1, 1, 1]
+    [0, 1, 1, 1, 1]
+  Step 3: Backtrack to find the longest common subsequence
+    [A, C, E] 
+  Result: The longest common subsequence is [A, C, E] 
+
+REAL_WORLD_ANALOGY: The LCS problem is similar to finding the longest common thread between two or more stories, where the thread represents the common elements or events that appear in multiple stories.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of dynamic programming and sequence comparison algorithms.

@@ -1,0 +1,63 @@
+TOPIC: AVL Tree
+
+DEFINITION: 
+An AVL tree is a self-balancing binary search tree that ensures the height of the tree remains relatively small by rotating nodes when the balance factor becomes too large, thus solving the problem of maintaining efficient search, insertion, and deletion operations. This balance is crucial for preventing the tree from becoming skewed, which would lead to reduced performance. 
+
+TIME_COMPLEXITY: 
+The time complexity for search, insertion, and deletion in an AVL tree is O(log n) in all cases, as the tree's height is kept logarithmic by the self-balancing mechanism.
+
+SPACE_COMPLEXITY: 
+The space complexity of an AVL tree is O(n), where n is the number of nodes in the tree, as each node requires a constant amount of space to store its value, child pointers, and balance factor.
+
+USE_WHEN: 
+Use an AVL tree when you need to frequently insert, delete, and search for elements in a dataset while maintaining an efficient order, such as in database indexing or file systems. This data structure is particularly useful when the dataset is constantly changing.
+
+AVOID_WHEN: 
+Avoid using an AVL tree when the dataset is mostly static or when memory is extremely limited, as the overhead of maintaining the balance factor and performing rotations can be unnecessary or too costly; in such cases, a simpler binary search tree or even an array might be more suitable.
+
+EXAMPLE: 
+Let's insert elements 5, 2, 8, 3, 9 into an AVL tree step by step:
+  - Start with an empty tree.
+  - Insert 5:        [5]
+  - Insert 2:      [5]
+             / 
+           [2]
+  - Insert 8:      [5]
+             / \
+           [2] [8]
+  - Insert 3: Since 3 is between 2 and 5, we insert it as the right child of 2.
+           [5]
+             / \
+           [2] [8]
+               \
+               [3]
+  - Insert 9: The tree becomes unbalanced, so we rotate:
+           [5]
+             / \
+           [2] [8]
+               \   \
+               [3] [9]
+           After rotation: 
+           [5]
+             / \
+           [2] [8]
+             \   / \
+            [3] [9]
+           Final balanced tree: 
+                 [5]
+               /     \
+             [2]     [8]
+               \       \
+               [3]     [9]
+  Result: 
+  The final balanced AVL tree is: 
+                 [5]
+               /     \
+             [2]     [8]
+               \       \
+               [3]     [9] 
+
+REAL_WORLD_ANALOGY: 
+An AVL tree can be thought of like a librarian who constantly rearranges books on shelves to ensure that the shelves remain balanced and it's easy to find any book, similar to how the tree balances itself to maintain efficient data retrieval.
+
+SOURCE_NOTE:

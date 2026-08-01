@@ -1,0 +1,24 @@
+TOPIC: Edit Distance
+
+DEFINITION: The edit distance between two strings is the minimum number of operations, such as insertions, deletions, and substitutions, required to transform one string into another. This concept solves the problem of measuring the similarity between two strings, which is crucial in various applications like spell-checking, data compression, and bioinformatics. It provides a quantitative measure of how different two strings are.
+
+TIME_COMPLEXITY: The time complexity of calculating the edit distance is O(m*n), where m and n are the lengths of the two strings, because we need to fill in a 2D matrix of size m x n to compute the edit distances between substrings.
+
+SPACE_COMPLEXITY: The space complexity is O(m*n) as well, which is used to store the 2D matrix that keeps track of the edit distances between substrings.
+
+USE_WHEN: Use the edit distance algorithm when you need to compare the similarity between two strings, such as in spell-checking or plagiarism detection applications. It's particularly useful when you want to identify the minimum number of operations required to transform one string into another.
+
+AVOID_WHEN: Avoid using the edit distance algorithm when dealing with very long strings, as its time and space complexity can be prohibitively expensive; in such cases, consider using approximate algorithms or heuristics instead.
+
+EXAMPLE:
+  Transform "kitten" into "sitting"
+  1. Start with "kitten"
+  2. Substitute "k" with "s" -> "sitten"
+  3. Substitute "e" with "i" -> "sittin"
+  4. Append "g" -> "sitting"
+  Result: 3 operations 
+ 
+
+REAL_WORLD_ANALOGY: The edit distance is similar to calculating the minimum number of steps required to rearrange the letters on a Scrabble board to form a new word, where each step involves adding, removing, or replacing a letter.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of dynamic programming and string algorithms.

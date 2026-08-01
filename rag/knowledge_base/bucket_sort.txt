@@ -1,0 +1,22 @@
+TOPIC: bucket sort
+
+DEFINITION: Bucket sort is a comparison-based sorting algorithm that distributes elements into a number of buckets, then sorts each bucket individually, typically using a simpler sorting algorithm. This approach is particularly useful for sorting large datasets of floating-point numbers or other continuous data. By dividing the data into smaller groups, bucket sort can achieve efficient sorting with minimal overhead.
+
+TIME_COMPLEXITY: The average-case time complexity of bucket sort is O(n + k), where n is the number of elements and k is the number of buckets, assuming a uniform distribution of elements. However, in the worst-case scenario, the time complexity can degrade to O(n^2) if all elements end up in a single bucket.
+
+SPACE_COMPLEXITY: The space complexity of bucket sort is O(n + k), as the algorithm requires additional memory to store the buckets and their contents.
+
+USE_WHEN: Bucket sort is particularly effective when dealing with large datasets of continuous data, such as floating-point numbers, and the distribution of elements is relatively uniform. It's also useful when memory is not a concern, and the goal is to achieve efficient sorting with minimal overhead.
+
+AVOID_WHEN: Bucket sort may not be the best choice for sorting discrete data or datasets with a large number of duplicate elements, as it can lead to poor performance and inefficient use of memory. In such cases, other sorting algorithms like quicksort or mergesort may be more suitable.
+
+EXAMPLE:
+  Initial array: [0.3, 0.1, 0.5, 0.2, 0.4]
+  -> Divide into buckets: [0.1, 0.2] [0.3, 0.4] [0.5]
+  -> Sort each bucket: [0.1, 0.2] [0.3, 0.4] [0.5]
+  -> Merge sorted buckets: [0.1, 0.2, 0.3, 0.4, 0.5] 
+  Result: [0.1, 0.2, 0.3, 0.4, 0.5] 
+
+REAL_WORLD_ANALOGY: Bucket sort can be thought of as categorizing a large collection of books into separate shelves based on their genres, and then arranging the books on each shelf in alphabetical order.
+
+SOURCE_NOTE:

@@ -1,0 +1,25 @@
+TOPIC: XOR Tricks
+
+DEFINITION: XOR tricks involve using the bitwise XOR operation to solve problems that require finding a single element in an array or detecting a cycle in a linked list. This technique takes advantage of the properties of XOR, which returns 1 if the two bits are different and 0 if they are the same, allowing for efficient and clever solutions. By applying XOR operations to elements in a specific order, we can eliminate duplicate values and find the desired result.
+
+TIME_COMPLEXITY: O(n), where n is the number of elements in the array or linked list, because we typically need to iterate through all elements once to apply the XOR operations.
+
+SPACE_COMPLEXITY: O(1), as we usually only need a constant amount of space to store the result of the XOR operations.
+
+USE_WHEN: XOR tricks are particularly useful when dealing with arrays or linked lists where we need to find a single element that appears only once, or when detecting a cycle in a linked list. They offer a clever and efficient solution to these problems.
+
+AVOID_WHEN: XOR tricks may not be the best choice when dealing with floating-point numbers or non-integer values, as the bitwise XOR operation is not well-defined for these types; instead, consider using other techniques like hashing or sorting.
+
+EXAMPLE:
+  Start with an array: [2, 3, 5, 2, 3]
+  Apply XOR to all elements:
+    2 XOR 3 = 1
+    1 XOR 5 = 4
+    4 XOR 2 = 6
+    6 XOR 3 = 5
+  Result: 5 
+  Checkmark: The single element that appears only once in the array is indeed 5.
+
+REAL_WORLD_ANALOGY: XOR tricks can be thought of like a game of "musical chairs" where all the pairs of identical elements "cancel each other out", leaving only the single unique element standing.
+
+SOURCE_NOTE: Concepts referenced from general knowledge of bitwise operations and algorithm design principles.

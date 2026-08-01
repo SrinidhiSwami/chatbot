@@ -1,0 +1,32 @@
+TOPIC: Kruskal's Algorithm (MST)
+
+DEFINITION: 
+Kruskal's Algorithm is a popular algorithm in graph theory that helps find the Minimum Spanning Tree (MST) of a connected, undirected, and weighted graph. It solves the problem of finding the subset of edges with the minimum total weight that connects all vertices in the graph. This algorithm is particularly useful for network design problems where the goal is to minimize the cost of connecting all nodes.
+
+TIME_COMPLEXITY: 
+The time complexity of Kruskal's Algorithm is O(E log E) or O(E log V), where E is the number of edges and V is the number of vertices, because it involves sorting all the edges by their weights.
+
+SPACE_COMPLEXITY: 
+The space complexity is O(V + E), as the algorithm needs to store the vertices and edges of the graph, as well as the disjoint-set data structure used to keep track of connected components.
+
+USE_WHEN: 
+Kruskal's Algorithm is the right tool when you need to find the Minimum Spanning Tree of a sparse graph, as it is more efficient than other algorithms like Prim's for such cases. It's also useful when the graph is represented as a list of edges.
+
+AVOID_WHEN: 
+Kruskal's Algorithm may not be the best choice for dense graphs, as its sorting step can be slower than the incremental approach used in Prim's Algorithm; in such cases, Prim's Algorithm might be more efficient.
+
+EXAMPLE: 
+Suppose we have a graph with vertices A, B, C, and edges [A-B:2, A-C:3, B-C:1]. 
+  1. Sort edges by weight: [B-C:1, A-B:2, A-C:3]
+  2. Initialize MST as empty and disjoint sets as {A}, {B}, {C}
+  3. Add B-C:1 to MST, merge sets {B}, {C} to {B,C}
+  4. Add A-B:2 to MST, merge sets {A}, {B,C} to {A,B,C}
+  5. Skip A-C:3 as it forms a cycle
+Result: MST = [B-C:1, A-B:2] 
+ 
+
+REAL_WORLD_ANALOGY: 
+Finding the Minimum Spanning Tree using Kruskal's Algorithm is similar to planning the most cost-efficient road network between cities, where the goal is to connect all cities with the least amount of total road length.
+
+SOURCE_NOTE: 
+Concepts referenced from general knowledge of graph theory and algorithms.

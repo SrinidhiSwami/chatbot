@@ -1,0 +1,30 @@
+TOPIC: Prim's Algorithm (MST)
+
+DEFINITION: 
+Prim's Algorithm is a method used to find the Minimum Spanning Tree (MST) of a connected, undirected, and weighted graph. It solves the problem of selecting the subset of edges in a graph that connect all the vertices together while minimizing the total edge cost. This is particularly useful in network design and optimization problems.
+
+TIME_COMPLEXITY: 
+The time complexity of Prim's Algorithm is O(E + V log V) in the worst case, where E is the number of edges and V is the number of vertices, due to the use of a priority queue to efficiently select the next edge to add to the MST.
+
+SPACE_COMPLEXITY: 
+The space complexity is O(V + E), which is used to store the graph and the MST.
+
+USE_WHEN: 
+Prim's Algorithm is the right tool when you need to find the minimum spanning tree of a connected graph, especially in scenarios where the graph is dense or has a large number of vertices. It's particularly useful in network design problems, such as designing a telecommunications network or a transportation system.
+
+AVOID_WHEN: 
+You should avoid using Prim's Algorithm when the graph is very sparse or when you need to find the shortest path between two specific vertices, in which case Dijkstra's Algorithm or other shortest path algorithms would be more suitable.
+
+EXAMPLE: 
+Consider a graph with vertices A, B, C, and edges [A-B:2, A-C:3, B-C:1]. 
+  Start with vertex A, and the MST is [A].
+  Select the edge A-B:2, and the MST becomes [A, B].
+  Select the edge B-C:1, and the MST becomes [A, B, C].
+  The final MST is [A-B:2, B-C:1] with a total cost of 3 
+  Checkmark: The minimum spanning tree has been found.
+
+REAL_WORLD_ANALOGY: 
+Finding the Minimum Spanning Tree using Prim's Algorithm is similar to building a network of roads between cities while trying to minimize the total cost of construction, ensuring that all cities are connected.
+
+SOURCE_NOTE: 
+Concepts referenced from general knowledge of graph theory and algorithms.
