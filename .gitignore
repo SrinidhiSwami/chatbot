@@ -2,3 +2,9 @@
 .env
 __pycache__/
 *.pyc
+# ChromaDB
+**/chroma_db/
+*.sqlite3
+
+# mem0
+memory/mem0_store/
