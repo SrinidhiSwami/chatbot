@@ -1,10 +1,12 @@
+# ChromaDB
+rag/chroma_db/
+memory/mem0_store/chroma_db/
+
+# SQLite
+*.sqlite3
+*.bin
+
+# Python
+__pycache__/
 .venv/
 .env
-__pycache__/
-*.pyc
-# ChromaDB
-**/chroma_db/
-*.sqlite3
-
-# mem0
-memory/mem0_store/
