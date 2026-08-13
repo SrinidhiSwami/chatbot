@@ -88,9 +88,11 @@ _PRONOUN_ONLY_PATTERN = re.compile(
 )
 
 _WORKED_EXAMPLE_PATTERN = re.compile(
-    r"\d+(?:\s*,\s*\d+){1,}.*\b(this|that|same)\b.*\b(search|sort|algorithm|method|approach|traversal)\b",
+    r"\d+(?:\s*,\s*\d+){1,}.*\b(this|that|same|additional info|additional information)\b.*\b(search|sort|algorithm|method|approach|traversal)\b",
     re.IGNORECASE,
 )
+
+_CODE_REQUEST_PATTERN = re.compile(r"\b(code|implementation|logic)\b", re.IGNORECASE)
 
 def is_followup_query(query: str, has_conversation_history: bool) -> bool:
     """
@@ -110,7 +112,7 @@ def is_followup_query(query: str, has_conversation_history: bool) -> bool:
         return True
 
     word_count = len(query.strip().split())
-    has_pronoun = bool(_PRONOUN_ONLY_PATTERN.search(query))
+    has_pronoun = bool(_PRONOUN_ONLY_PATTERN.search(query)) or bool(_CODE_REQUEST_PATTERN.search(query))
     mentions_topic = bool(extract_topics(query))
 
     if has_pronoun and not mentions_topic and word_count <= 8:

@@ -47,7 +47,7 @@ class GroqProvider(LLMProvider):
                 model=self._model,
                 messages=messages,
                 temperature=config.LOCAL_MODEL_TEMPERATURE,
-                max_tokens=config.LOCAL_MODEL_MAX_NEW_TOKENS,
+                max_tokens=config.GROQ_MAX_TOKENS,
                 stream=False,
             )
         except Exception:

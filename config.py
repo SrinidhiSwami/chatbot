@@ -77,6 +77,7 @@ LOCAL_MODEL_TEMPERATURE = float(os.getenv("LOCAL_MODEL_TEMPERATURE", 0.3))
 LOCAL_MODEL_LOAD_IN_4BIT = os.getenv("LOCAL_MODEL_LOAD_IN_4BIT", "True") == "True"
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+GROQ_MAX_TOKENS = int(os.getenv("GROQ_MAX_TOKENS", 1024))
 GROQ_MODEL_NAME = os.getenv("GROQ_MODEL_NAME", "llama-3.3-70b-versatile")
 
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
