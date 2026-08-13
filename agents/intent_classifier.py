@@ -115,7 +115,9 @@ def is_followup_query(query: str, has_conversation_history: bool) -> bool:
     has_pronoun = bool(_PRONOUN_ONLY_PATTERN.search(query)) or bool(_CODE_REQUEST_PATTERN.search(query))
     mentions_topic = bool(extract_topics(query))
 
-    if has_pronoun and not mentions_topic and word_count <= 8:
+    # if has_pronoun and not mentions_topic and word_count <= 8:
+    #     return True
+    if not mentions_topic and word_count <= 8 and has_conversation_history:
         return True
 
     return False

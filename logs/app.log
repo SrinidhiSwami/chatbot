@@ -457,3 +457,22 @@ openai.OpenAIError: The api_key client option must be set either by passing api_
 2026-08-13 11:13:54,156 | INFO     | dsa_chatbot.agents.router | Routed to SINGLE_TOPIC: 'explain merge sort with the complexities, time and space and also give me an example' | topic=Merge Sort
 2026-08-13 11:13:54,347 | INFO     | dsa_chatbot.rag.retriever | Query='explain merge sort with the complexities, time and space and also give me an example' | candidates=1 | passed_threshold=1 | threshold=-1.00
 2026-08-13 11:13:55,805 | INFO     | dsa_chatbot.chat_service | Chat turn complete | user_id=None | route=single_topic | topics=['Merge Sort'] | session_id=None
+2026-08-13 11:29:54,325 | INFO     | dsa_chatbot.agents.router | Routed to SINGLE_TOPIC: 'explain binary search' | topic=Binary Search
+2026-08-13 11:29:54,958 | INFO     | dsa_chatbot.rag.retriever | Query='explain binary search' | candidates=1 | passed_threshold=1 | threshold=-1.00
+2026-08-13 11:29:56,047 | INFO     | dsa_chatbot.llm.generate | LLM provider initialized: GroqProvider
+2026-08-13 11:29:58,055 | INFO     | dsa_chatbot.chat_service | Chat turn complete | user_id=None | route=single_topic | topics=['Binary Search'] | session_id=None
+2026-08-13 11:30:28,709 | INFO     | dsa_chatbot.agents.router | Routed to FOLLOWUP: 'provide additional info on this'
+2026-08-13 11:30:31,028 | INFO     | dsa_chatbot.agents.followup | Follow-up query reuses existing conversation context (topics=['Binary Search']); skipping fresh retrieval.
+2026-08-13 11:30:34,401 | INFO     | dsa_chatbot.chat_service | Chat turn complete | user_id=None | route=followup | topics=[] | session_id=None
+2026-08-13 11:31:25,316 | INFO     | dsa_chatbot.agents.router | Routed to OUT_OF_SCOPE: 'give me the recursive version'
+2026-08-13 11:31:25,933 | INFO     | dsa_chatbot.chat_service | Chat turn complete | user_id=None | route=out_of_scope | topics=[] | session_id=None
+2026-08-13 11:33:33,952 | INFO     | dsa_chatbot.agents.router | Routed to SINGLE_TOPIC: 'explain binary search' | topic=Binary Search
+2026-08-13 11:33:34,230 | INFO     | dsa_chatbot.rag.retriever | Query='explain binary search' | candidates=1 | passed_threshold=1 | threshold=-1.00
+2026-08-13 11:33:35,468 | INFO     | dsa_chatbot.llm.generate | LLM provider initialized: GroqProvider
+2026-08-13 11:33:37,390 | INFO     | dsa_chatbot.chat_service | Chat turn complete | user_id=None | route=single_topic | topics=['Binary Search'] | session_id=None
+2026-08-13 11:34:03,723 | INFO     | dsa_chatbot.agents.router | Routed to FOLLOWUP: 'provide additional info'
+2026-08-13 11:34:06,032 | INFO     | dsa_chatbot.agents.followup | Follow-up query reuses existing conversation context (topics=['Binary Search']); skipping fresh retrieval.
+2026-08-13 11:34:07,692 | INFO     | dsa_chatbot.chat_service | Chat turn complete | user_id=None | route=followup | topics=[] | session_id=None
+2026-08-13 11:34:26,287 | INFO     | dsa_chatbot.agents.router | Routed to FOLLOWUP: 'give me the recursive implementation'
+2026-08-13 11:34:30,210 | INFO     | dsa_chatbot.agents.followup | Follow-up query reuses existing conversation context (topics=['Binary Search', 'Binary Search Tree', 'Linear Search']); skipping fresh retrieval.
+2026-08-13 11:34:31,566 | INFO     | dsa_chatbot.chat_service | Chat turn complete | user_id=None | route=followup | topics=[] | session_id=None
